@@ -62,6 +62,15 @@ I’m a Data and AI enthusiast with 5 years of experience across product develop
 ![Image](https://github.com/user-attachments/assets/c2f9a739-d58c-4460-ac02-7bca74b04d4a)
 
 - Streamlit app to clean and combine multiple Excel files with the same structure, handling duplicates, missing values, and formatting.
-- Supports six fixed features including both numerical and text data, designed mainly for demonstration and not production use.
+- Supports six fixed features, including numerical and text data, and is designed mainly for demonstration and not production use.
 - Built using Python and Streamlit.
+
+
+**[AI-Powered Invoice Extractor](https://github.com/izzad2413/ai_powered_invoice_extractor)**
+
+![Image](https://github.com/user-attachments/assets/a3a05391-b9b7-4c74-98a2-b767465af608)
+
+- AI-powered app that extracts information from invoice images (JPG, JPEG, PNG) based on user prompts.
+- Built using Python, Streamlit, and VS Code.
+- Future updates will support PDF uploads and multiple file uploads.
 
