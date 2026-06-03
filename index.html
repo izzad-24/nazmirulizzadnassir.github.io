@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nazmirul Izzad Nassir — Data & AI</title>
+<meta name="description" content="Data & AI professional with 5 years of experience in Python, ML, and Business Intelligence.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<script>
+/* ============================================================
+   ✏️  YOUR PORTFOLIO CONTENT — EDIT EVERYTHING HERE
+   ============================================================
+   This is the ONLY section you need to touch to update
+   your portfolio. The design takes care of itself.
+   ============================================================ */
+
+const PORTFOLIO = {
+
+  /* ── PERSONAL ─────────────────────────────────────────── */
+  name:       "Nazmirul Izzad Nassir",
+  shortName:  "N.Izzad",           // shown in the nav logo
+  location:   "Malaysia",
+  role:       "Turning data into decisions",
+  photo:      "https://izzad-24.github.io/nazmirulizzadnassir.github.io/img/headshot_circle.png",
+
+  // Two short paragraphs for the About section
+  bio: [
+    `I'm a <strong>Data & AI enthusiast</strong> with 5 years of hands-on experience spanning product development, customer experience, business intelligence, and R&D. I thrive on <strong>transforming raw data into actionable insights</strong> that drive real decisions.`,
+    `My academic foundation — an <strong>MSc. in Business Intelligence & Analytics</strong> — paired with a genuine love for research fuels my ability to tackle complex, real-world problems creatively.`
+  ],
+
+  // Three numbers shown under your photo
+  stats: [
+    { num: "5+",   label: "Years Exp."    },
+    { num: "5",    label: "Projects"      },
+    { num: "MSc.", label: "BI & Analytics" },
+  ],
+
+  cvUrl: "https://docs.google.com/document/d/e/2PACX-1vSRPJmPcsVqXHeTWjBRjN8zWxbRW9Bdqxc297ZOg8_H62M_Mt7ee29d2XBREPubX7yCGUcR3UIQ3dTz/pub",
+
+  /* ── CONTACT ───────────────────────────────────────────── */
+  // icon choices: "linkedin" | "email" | "threads" | "phone" | "github" | "twitter"
+  contact: [
+    { icon: "linkedin", label: "LinkedIn", value: "nazmirul-izzad-nassir",        url: "https://www.linkedin.com/in/nazmirul-izzad-nassir" },
+    { icon: "email",    label: "Email",    value: "nazmirulizzadnassir@gmail.com", url: "mailto:nazmirulizzadnassir@gmail.com" },
+    { icon: "threads",  label: "Threads",  value: "@nazmirulizzadnassir",          url: "https://www.threads.net/@nazmirulizzadnassir" },
+    { icon: "phone",    label: "Phone",    value: "017 326 4080",                  url: null },
+  ],
+
+  /* ── SKILLS ────────────────────────────────────────────── */
+  // Add/remove categories or tags freely
+  skills: [
+    { category: "Languages",   tags: ["Python", "SQL", "HTML/CSS", "Bash"] },
+    { category: "Databases",   tags: ["PostgreSQL", "MySQL", "MongoDB"] },
+    { category: "ML / AI",     tags: ["TensorFlow", "Scikit-learn", "NLP", "Deep Learning"] },
+    { category: "Frameworks",  tags: ["Streamlit", "Django", "FastAPI", "Pandas"] },
+    { category: "BI & Viz",    tags: ["Power BI", "Tableau", "Matplotlib", "Plotly"] },
+    { category: "Tools & Dev", tags: ["Git", "VS Code", "Docker", "Jupyter"] },
+  ],
+
+  /* ── PROJECTS ──────────────────────────────────────────── */
+  // To add a new project, copy one block below and paste it
+  // at the top of the list (newest first). Fill in the fields.
+  projects: [
+    {
+      tag:   "Machine Learning · Research",
+      title: "Predicting Sustainable Tourism in Malaysia's Accommodation Sector",
+      desc:  "Classified sustainable accommodations using SVM, Decision Tree, Random Forest, KNN, and MLP on 17,866 OTA samples. Deployed as an interactive Streamlit app with Tableau visualisations.",
+      stack: ["Python", "Scikit-learn", "Streamlit", "Tableau"],
+      image: "https://github.com/user-attachments/assets/e5c83fec-b504-4f09-8627-f9fb4c100cab",
+      url:   "https://github.com/izzad2413/sustainable_ota",
+    },
+    {
+      tag:   "NLP · Sentiment Analysis",
+      title: "Visitor Experiences at Sepilok Orangutan Sanctuary",
+      desc:  "Analysed 3,657 TripAdvisor reviews with 85% positive sentiment identified. Best-performing Random Forest model deployed via Streamlit to surface guest satisfaction insights.",
+      stack: ["Python", "NLP", "Random Forest", "Streamlit"],
+      image: "https://github.com/user-attachments/assets/d212530f-8549-4570-9a8a-b30e7a00749b",
+      url:   "https://github.com/izzad2413/nlp-sentiment-analysis-sepilok",
+    },
+    {
+      tag:   "ML Deployment · Web App",
+      title: "Airfare Prediction Model Deployment",
+      desc:  "Logistic regression and deep learning model for flight price prediction. Full EDA, preprocessing pipeline, and a polished Django web application for end-user predictions.",
+      stack: ["Python", "Django", "Deep Learning", "Kaggle"],
+      image: "https://github.com/user-attachments/assets/abc9a8ce-d68a-40ef-9180-3f1be92be74d",
+      url:   "https://github.com/izzad2413/django_project",
+    },
+    {
+      tag:   "Data Engineering · Utility",
+      title: "Excel Data Cleaner",
+      desc:  "Streamlit app to clean and merge multiple Excel files with identical structure — handling duplicates, missing values, and formatting across six fixed feature types.",
+      stack: ["Python", "Streamlit", "Pandas", "Excel"],
+      image: "https://github.com/user-attachments/assets/c2f9a739-d58c-4460-ac02-7bca74b04d4a",
+      url:   "https://github.com/izzad2413/excel_dataset_preprocess",
+    },
+    {
+      tag:   "Generative AI · Computer Vision",
+      title: "AI-Powered Invoice Extractor",
+      desc:  "Extracts structured data from invoice images (JPG, JPEG, PNG) using AI and natural language prompts. Built with Python and Streamlit; future roadmap includes PDF and batch upload support.",
+      stack: ["Python", "Generative AI", "Streamlit", "VS Code"],
+      image: "https://github.com/user-attachments/assets/a3a05391-b9b7-4c74-98a2-b767465af608",
+      url:   "https://github.com/izzad2413/ai_powered_invoice_extractor",
+    },
+  ],
+
+};
+/* ============================================================
+   🚫  STOP HERE — no need to edit anything below this line
+   ============================================================ */
+</script>
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #0b0b0b; --bg-card: #141414; --bg-card-hover: #1c1c1c;
+    --border: rgba(255,255,255,0.07); --border-hover: rgba(255,255,255,0.14);
+    --text: #ede8e0; --text-muted: #6e6b65; --text-secondary: #9e9890;
+    --accent: #e6a832; --accent-dim: rgba(230,168,50,0.12); --accent-border: rgba(230,168,50,0.3);
+  }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font-family: 'Manrope', sans-serif; font-size: 15px; line-height: 1.7; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+
+  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 0 clamp(1.5rem, 5vw, 4rem); height: 64px; background: rgba(11,11,11,0.85); backdrop-filter: blur(20px); border-bottom: 1px solid var(--border); }
+  .nav-logo { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1rem; letter-spacing: .04em; color: var(--text); text-decoration: none; }
+  .nav-logo span { color: var(--accent); }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a { font-size: 0.8rem; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--text-muted); text-decoration: none; transition: color .2s; }
+  .nav-links a:hover { color: var(--text); }
+  .nav-cta { font-size: 0.8rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); background: var(--accent-dim); border: 1px solid var(--accent-border); padding: .45rem 1.1rem; border-radius: 4px; text-decoration: none; transition: background .2s, color .2s; }
+  .nav-cta:hover { background: var(--accent); color: #0b0b0b; }
+
+  section { padding: clamp(5rem, 10vw, 9rem) clamp(1.5rem, 5vw, 4rem); max-width: 1160px; margin: 0 auto; }
+
+  #hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding-top: 100px; max-width: none; padding-left: clamp(1.5rem, 8vw, 10rem); padding-right: clamp(1.5rem, 8vw, 10rem); position: relative; overflow: hidden; }
+  .hero-grid-bg { position: absolute; inset: 0; background-image: linear-gradient(var(--border) 1px, transparent 1px), linear-gradient(90deg, var(--border) 1px, transparent 1px); background-size: 60px 60px; mask-image: radial-gradient(ellipse 80% 70% at 50% 50%, black 30%, transparent 100%); pointer-events: none; }
+  .hero-eyebrow { font-size: 0.75rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.5rem; display: flex; align-items: center; gap: .75rem; opacity: 0; animation: fadeUp .7s ease .1s forwards; }
+  .hero-eyebrow::before { content: ''; display: block; width: 28px; height: 1px; background: var(--accent); }
+  .hero-name { font-family: 'Syne', sans-serif; font-size: clamp(3rem, 7vw, 7rem); font-weight: 800; line-height: 1.0; letter-spacing: -.02em; color: var(--text); margin-bottom: .5rem; opacity: 0; animation: fadeUp .7s ease .25s forwards; }
+  .hero-name .accent-line { color: var(--accent); }
+  .hero-role { font-family: 'Syne', sans-serif; font-size: clamp(1.5rem, 3.5vw, 3rem); font-weight: 400; color: var(--text-secondary); letter-spacing: -.01em; margin-bottom: 2rem; opacity: 0; animation: fadeUp .7s ease .35s forwards; }
+  .hero-bio { max-width: 560px; font-size: 1rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 3rem; opacity: 0; animation: fadeUp .7s ease .45s forwards; }
+  .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; opacity: 0; animation: fadeUp .7s ease .55s forwards; }
+  .btn-primary { display: inline-flex; align-items: center; gap: .5rem; padding: .75rem 1.75rem; background: var(--accent); color: #0b0b0b; font-size: .85rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; text-decoration: none; border-radius: 4px; transition: opacity .2s, transform .2s; }
+  .btn-primary:hover { opacity: .88; transform: translateY(-1px); }
+  .btn-secondary { display: inline-flex; align-items: center; gap: .5rem; padding: .75rem 1.75rem; background: transparent; color: var(--text); font-size: .85rem; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; text-decoration: none; border: 1px solid var(--border-hover); border-radius: 4px; transition: border-color .2s, background .2s; }
+  .btn-secondary:hover { border-color: var(--text-secondary); background: rgba(255,255,255,.04); }
+  .hero-scroll-hint { position: absolute; bottom: 2.5rem; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: .5rem; font-size: .7rem; letter-spacing: .15em; text-transform: uppercase; color: var(--text-muted); opacity: 0; animation: fadeUp .7s ease 1.1s forwards; }
+  .scroll-line { width: 1px; height: 40px; background: linear-gradient(to bottom, var(--accent), transparent); animation: scrollPulse 2s ease infinite; }
+
+  .section-label { font-size: 0.72rem; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; display: flex; align-items: center; gap: .75rem; }
+  .section-label::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+  .section-title { font-family: 'Syne', sans-serif; font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 700; color: var(--text); line-height: 1.1; letter-spacing: -.02em; margin-bottom: 1rem; }
+  .section-subtitle { font-size: 1rem; color: var(--text-secondary); max-width: 520px; margin-bottom: 4rem; line-height: 1.8; }
+
+  #about { padding-bottom: 0; }
+  .about-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 5rem; align-items: start; }
+  .about-photo-wrap { position: relative; aspect-ratio: 1; }
+  .about-photo-wrap::before { content: ''; position: absolute; inset: -8px; top: 8px; left: 8px; border: 1px solid var(--accent-border); border-radius: 6px; z-index: 0; }
+  .about-photo { position: relative; z-index: 1; width: 100%; border-radius: 4px; filter: grayscale(20%); object-fit: cover; aspect-ratio: 1; display: block; }
+  .about-text { color: var(--text-secondary); font-size: 1rem; line-height: 1.9; margin-bottom: 1.5rem; }
+  .about-text strong { color: var(--text); font-weight: 600; }
+  .about-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 6px; overflow: hidden; margin-bottom: 2.5rem; margin-top: 1rem; }
+  .stat-item { background: var(--bg-card); padding: 1.25rem 1rem; text-align: center; }
+  .stat-num { font-family: 'Syne', sans-serif; font-size: 1.8rem; font-weight: 800; color: var(--accent); display: block; }
+  .stat-label { font-size: .72rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--text-muted); display: block; margin-top: .2rem; }
+
+  #skills { padding-top: 5rem; }
+  .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+  .skill-category { background: var(--bg-card); padding: 1.75rem; transition: background .2s; }
+  .skill-category:hover { background: var(--bg-card-hover); }
+  .skill-cat-label { font-size: .72rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; color: var(--accent); margin-bottom: 1rem; }
+  .skill-tags { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .tag { font-size: .75rem; font-weight: 500; color: var(--text-secondary); background: rgba(255,255,255,0.04); border: 1px solid var(--border); padding: .3rem .7rem; border-radius: 3px; transition: border-color .2s, color .2s; }
+  .tag:hover { border-color: var(--accent-border); color: var(--text); }
+
+  .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+  .project-card { background: var(--bg-card); display: flex; flex-direction: column; transition: background .25s; text-decoration: none; color: inherit; position: relative; overflow: hidden; }
+  .project-card:hover { background: var(--bg-card-hover); }
+  .project-card::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 2px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform .3s ease; }
+  .project-card:hover::after { transform: scaleX(1); }
+  .project-img { width: 100%; aspect-ratio: 16/9; object-fit: cover; filter: grayscale(20%) brightness(.9); transition: filter .3s; display: block; }
+  .project-card:hover .project-img { filter: grayscale(0%) brightness(1); }
+  .project-body { padding: 1.5rem; flex: 1; display: flex; flex-direction: column; }
+  .project-tag { font-size: .68rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-bottom: .75rem; }
+  .project-title { font-family: 'Syne', sans-serif; font-size: 1.05rem; font-weight: 700; color: var(--text); line-height: 1.3; margin-bottom: .8rem; }
+  .project-desc { font-size: .85rem; color: var(--text-secondary); line-height: 1.75; flex: 1; margin-bottom: 1.2rem; }
+  .project-stack { display: flex; flex-wrap: wrap; gap: .35rem; margin-bottom: 1rem; }
+  .project-stack span { font-size: .68rem; font-weight: 600; color: var(--text-muted); background: rgba(255,255,255,0.04); border: 1px solid var(--border); padding: .25rem .6rem; border-radius: 2px; letter-spacing: .06em; text-transform: uppercase; }
+  .project-link { font-size: .78rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); display: inline-flex; align-items: center; gap: .4rem; opacity: 0; transform: translateY(4px); transition: opacity .2s, transform .2s; }
+  .project-card:hover .project-link { opacity: 1; transform: translateY(0); }
+
+  #contact { border-top: 1px solid var(--border); }
+  .contact-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; }
+  .contact-links { display: flex; flex-direction: column; gap: 1rem; }
+  .contact-link { display: flex; align-items: center; gap: 1rem; padding: 1rem 1.25rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: 6px; text-decoration: none; color: var(--text); transition: border-color .2s, background .2s; }
+  .contact-link:hover { border-color: var(--accent-border); background: var(--accent-dim); }
+  .contact-link-icon { width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; background: var(--accent-dim); border-radius: 4px; flex-shrink: 0; color: var(--accent); }
+  .contact-link-label { font-size: .68rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; color: var(--text-muted); }
+  .contact-link-value { font-size: .9rem; font-weight: 500; color: var(--text); }
+  .contact-cta-block { padding: 2.5rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; }
+  .contact-cta-title { font-family: 'Syne', sans-serif; font-size: 1.6rem; font-weight: 700; color: var(--text); line-height: 1.2; margin-bottom: .75rem; }
+  .contact-cta-text { font-size: .9rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 1.75rem; }
+
+  footer { border-top: 1px solid var(--border); padding: 2rem clamp(1.5rem, 5vw, 4rem); display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+  footer p { font-size: .78rem; color: var(--text-muted); }
+  footer a { color: var(--text-muted); text-decoration: none; transition: color .2s; }
+  footer a:hover { color: var(--accent); }
+
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes scrollPulse { 0%, 100% { opacity: .3; } 50% { opacity: 1; } }
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity .65s ease, transform .65s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .reveal-delay-1 { transition-delay: .1s; }
+  .reveal-delay-2 { transition-delay: .2s; }
+  .reveal-delay-3 { transition-delay: .3s; }
+
+  @media (max-width: 720px) {
+    .nav-links { display: none; }
+    .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .about-photo-wrap { max-width: 260px; }
+    .contact-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+    .projects-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<nav id="nav"></nav>
+
+<div id="hero">
+  <div class="hero-grid-bg"></div>
+</div>
+
+<section id="about"></section>
+<section id="skills"></section>
+<section id="projects"></section>
+<section id="contact"></section>
+<footer id="footer"></footer>
+
+<script>
+/* ── SVG ICONS ── */
+const ICONS = {
+  linkedin: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>`,
+  email:    `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>`,
+  threads:  `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 7.5c-1.333-3-3.667-4.5-7-4.5C7.5 3 4 6.5 4 12s3.5 9 8 9c3.5 0 6.5-2 7.5-5.5"/><path d="M12.5 8C10 8 8.5 9.5 8.5 12c0 2.5 2 3.5 4 3.5 1.5 0 3-.5 3.5-2.5"/></svg>`,
+  phone:    `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.14 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.05 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 9.91a16 16 0 0 0 5 5l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>`,
+  github:   `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>`,
+  twitter:  `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>`,
+  arrow:    `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>`,
+  download: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>`,
+  external: `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M7 7h10v10"/></svg>`,
+};
+
+/* ── BUILD NAV ── */
+const [first, ...rest] = PORTFOLIO.name.split(' ');
+document.getElementById('nav').innerHTML = `
+  <a href="#hero" class="nav-logo">${PORTFOLIO.shortName.replace('.', '<span>.</span>')}</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="${PORTFOLIO.cvUrl}" target="_blank" class="nav-cta">View CV</a>
+`;
+
+/* ── BUILD HERO ── */
+const nameParts = PORTFOLIO.name.split(' ');
+const heroName  = nameParts.length >= 3
+  ? `${nameParts[0]}<br><span class="accent-line">${nameParts[1]}</span> ${nameParts.slice(2).join(' ')}`
+  : `<span class="accent-line">${PORTFOLIO.name}</span>`;
+
+document.getElementById('hero').innerHTML += `
+  <p class="hero-eyebrow">Data & AI Professional — ${PORTFOLIO.location}</p>
+  <h1 class="hero-name">${heroName}</h1>
+  <p class="hero-role">${PORTFOLIO.role}</p>
+  <p class="hero-bio">${PORTFOLIO.bio[0].replace(/<[^>]+>/g, '')}</p>
+  <div class="hero-actions">
+    <a href="#projects" class="btn-primary">View My Work ${ICONS.arrow}</a>
+    <a href="#contact"  class="btn-secondary">Get in Touch</a>
+  </div>
+  <div class="hero-scroll-hint"><div class="scroll-line"></div><span>Scroll</span></div>
+`;
+
+/* ── BUILD ABOUT ── */
+const bioHTML  = PORTFOLIO.bio.map(p => `<p class="about-text reveal reveal-delay-2">${p}</p>`).join('');
+const statHTML = PORTFOLIO.stats.map(s => `
+  <div class="stat-item">
+    <span class="stat-num">${s.num}</span>
+    <span class="stat-label">${s.label}</span>
+  </div>`).join('');
+
+document.getElementById('about').innerHTML = `
+  <div class="about-grid">
+    <div class="about-photo-wrap reveal">
+      <img src="${PORTFOLIO.photo}" alt="${PORTFOLIO.name}" class="about-photo">
+    </div>
+    <div>
+      <p class="section-label reveal">About Me</p>
+      <h2 class="section-title reveal reveal-delay-1">Curious by nature.<br>Analytical by craft.</h2>
+      ${bioHTML}
+      <div class="about-stats reveal reveal-delay-3">${statHTML}</div>
+    </div>
+  </div>
+`;
+
+/* ── BUILD SKILLS ── */
+const skillsHTML = PORTFOLIO.skills.map(cat => `
+  <div class="skill-category">
+    <p class="skill-cat-label">${cat.category}</p>
+    <div class="skill-tags">${cat.tags.map(t => `<span class="tag">${t}</span>`).join('')}</div>
+  </div>`).join('');
+
+document.getElementById('skills').innerHTML = `
+  <p class="section-label reveal">Toolkit</p>
+  <h2 class="section-title reveal reveal-delay-1">Technical Skills</h2>
+  <p class="section-subtitle reveal reveal-delay-2">The technologies and tools I use to build, analyse, and deploy data solutions.</p>
+  <div class="skills-grid reveal reveal-delay-3">${skillsHTML}</div>
+`;
+
+/* ── BUILD PROJECTS ── */
+const projectsHTML = PORTFOLIO.projects.map((p, i) => `
+  <a href="${p.url}" target="_blank" class="project-card reveal${i % 2 === 1 ? ' reveal-delay-1' : ''}">
+    <img src="${p.image}" alt="${p.title}" class="project-img">
+    <div class="project-body">
+      <p class="project-tag">${p.tag}</p>
+      <h3 class="project-title">${p.title}</h3>
+      <p class="project-desc">${p.desc}</p>
+      <div class="project-stack">${p.stack.map(s => `<span>${s}</span>`).join('')}</div>
+      <span class="project-link">View on GitHub ${ICONS.external}</span>
+    </div>
+  </a>`).join('');
+
+document.getElementById('projects').innerHTML = `
+  <p class="section-label reveal">Portfolio</p>
+  <h2 class="section-title reveal reveal-delay-1">Real-World Projects</h2>
+  <p class="section-subtitle reveal reveal-delay-2">End-to-end data science and AI solutions — from research and modelling to deployed applications.</p>
+  <div class="projects-grid">${projectsHTML}</div>
+`;
+
+/* ── BUILD CONTACT ── */
+const contactHTML = PORTFOLIO.contact.map((c, i) => {
+  const tag  = c.url ? `<a href="${c.url}" ${c.url.startsWith('http') ? 'target="_blank"' : ''} class="contact-link reveal reveal-delay-${i}">` : `<div class="contact-link reveal reveal-delay-${i}" style="cursor:default;">`;
+  const end  = c.url ? '</a>' : '</div>';
+  return `${tag}
+    <div class="contact-link-icon">${ICONS[c.icon] || ''}</div>
+    <div><div class="contact-link-label">${c.label}</div><div class="contact-link-value">${c.value}</div></div>
+  ${end}`;
+}).join('');
+
+document.getElementById('contact').innerHTML = `
+  <div class="contact-inner">
+    <div>
+      <p class="section-label reveal">Contact</p>
+      <h2 class="section-title reveal reveal-delay-1">Let's Connect</h2>
+      <p class="section-subtitle reveal reveal-delay-2" style="margin-bottom:2rem;">Open to opportunities, collaborations, and conversations about data, AI, and impactful technology.</p>
+      <div class="contact-links">${contactHTML}</div>
+    </div>
+    <div class="contact-cta-block reveal reveal-delay-2">
+      <h3 class="contact-cta-title">Ready to work<br>together?</h3>
+      <p class="contact-cta-text">I'm currently exploring new opportunities in data science, AI engineering, and business intelligence. If you're looking for someone who brings both technical depth and business acumen — let's talk.</p>
+      <a href="${PORTFOLIO.cvUrl}" target="_blank" class="btn-primary">Download Full CV ${ICONS.download}</a>
+    </div>
+  </div>
+`;
+
+/* ── BUILD FOOTER ── */
+document.getElementById('footer').innerHTML = `
+  <p>© ${new Date().getFullYear()} ${PORTFOLIO.name}. Built with care.</p>
+  <p>
+    <a href="https://github.com/izzad-24/nazmirulizzadnassir.github.io" target="_blank">GitHub</a>
+    &nbsp;·&nbsp;
+    <a href="${PORTFOLIO.contact.find(c => c.icon === 'linkedin')?.url || '#'}" target="_blank">LinkedIn</a>
+  </p>
+`;
+
+/* ── SCROLL REVEAL ── */
+const obs = new IntersectionObserver(
+  entries => entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } }),
+  { threshold: 0.1, rootMargin: '0px 0px -40px 0px' }
+);
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
